@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tómas Darri Þorsteinsson | Strongman & Strength Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Optional: tweak letter spacing for right-side nav */
+        .right-nav a { letter-spacing: 0.03em; }
+        body { font-family: 'Open Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Bebas Neue', sans-serif; text-transform: uppercase; letter-spacing: 0.03em; }
+        /* Make underlying sections appear above fixed hero */
+        main, section { position: relative; }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <!-- Top-right controls -->
+    <div class="fixed top-6 left-6 z-40 flex items-center gap-4">
+        <a href="#home" class="block bg-white/0 rounded">
+            <img src="logo.png" alt="Logo" class="h-16 sm:h-20 md:h-24 w-auto drop-shadow-lg"/>
+        </a>
+    </div>
+    <div class="fixed top-6 right-6 z-40 flex items-center gap-4">
+        <div id="lang" class="flex items-center gap-2 bg-white/10 hover:bg-white/20 transition-colors text-sm font-semibold px-3 py-1 rounded cursor-pointer">
+            <span id="lang-label">EN</span>
+        </div>
+        <button id="menuBtn" aria-label="Open menu" class="relative w-10 h-10 rounded border border-white/70 hover:border-white transition-colors flex flex-col items-center justify-center gap-1.5 md:hidden">
+            <span class="block w-6 h-0.5 bg-white"></span>
+            <span class="block w-6 h-0.5 bg-white"></span>
+            <span class="block w-6 h-0.5 bg-white"></span>
+            </button>
+                </div>
+            
+    
+            
+    <!-- Hero -->
+    <section id="home" class="fixed inset-0 w-full h-screen bg-cover bg-center z-0" style="background-image: url('hero%20image.png');">
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- Right-side vertical navigation over hero (desktop only) -->
+        <nav class="right-nav hidden md:flex absolute right-8 top-1/2 -translate-y-1/2 z-10 flex-col items-end text-right gap-6 text-white/90">
+            <a href="#about" class="hover:text-white transition-colors" data-i18n="nav.about">ABOUT ME</a>
+            <a href="#program" class="hover:text-white transition-colors" data-i18n="nav.program">THE PROGRAM</a>
+            <a href="#faq" class="hover:text-white transition-colors" data-i18n="nav.faq">FAQ</a>
+            <a href="#career" class="hover:text-white transition-colors" data-i18n="nav.career">CAREER</a>
+            <a href="#contact" class="hover:text-white transition-colors" data-i18n="nav.contact">GET IN TOUCH</a>
+        </nav>
+
+        <!-- Text block (bottom-left) -->
+        <div class="z-10 max-w-6xl mx-auto h-full">
+            <div class="absolute left-6 sm:left-12 bottom-24">
+                <div class="inline-block bg-yellow-400 text-black text-xs sm:text-sm font-extrabold px-3 py-1 tracking-wide shadow-lg" data-i18n="hero.tag">STRONGMAN</div>
+                <h1 class="mt-4 text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight drop-shadow-md" data-i18n="hero.title">Tómas Darri Þorsteinsson</h1>
+            </div>
+        </div>
+        </section>
+        <!-- Spacer so sections appear to slide up over the fixed hero -->
+        <div class="h-screen" aria-hidden="true"></div>
+        
+    <!-- Anchor sections (placeholders) -->
+    <section id="about" class="relative z-10 py-20 bg-neutral-950">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-10 items-stretch">
+                <div class="relative rounded-lg overflow-hidden shadow-lg">
+                    <img src="about.png" alt="Training journey" class="w-full h-full object-cover min-h-[60vh] md:min-h-[80vh]">
+                </div>
+                <div class="bg-neutral-900/60 border border-white/10 rounded-2xl p-8 shadow-xl">
+                    <h2 class="text-3xl md:text-4xl font-bold" data-i18n="about.title">About Me</h2>
+                    <div class="mt-2 h-1 w-16 bg-yellow-400"></div>
+                    <p class="mt-6 text-white/80" data-i18n="about.intro">How did I get to where I am today? From sitting at home to becoming Iceland’s top powerlifter — and what you can do to maximize your own progress.</p>
+                    <div class="mt-8 space-y-8">
+                        <div class="border-t border-white/10 pt-6">
+                            <h3 class="text-lg font-semibold" data-i18n="about.agi.title">Discipline</h3>
+                            <p class="mt-3 text-white/80 leading-relaxed" data-i18n="about.agi.body">Self-control and sticking to the plan. Some days energy is low; you show up anyway and do the work. Those sessions often turn out best.</p>
+                        </div>
+                        <div class="border-t border-white/10 pt-6">
+                            <h3 class="text-lg font-semibold" data-i18n="about.patience.title">Patience</h3>
+                            <p class="mt-3 text-white/80 leading-relaxed" data-i18n="about.patience.body">Clear short- and long-term goals, executed consistently. Progress is built day by day by completing the right work.</p>
+                        </div>
+                        <div class="border-t border-white/10 pt-6">
+                            <h3 class="text-lg font-semibold" data-i18n="about.routine.title">Routine</h3>
+                            <p class="mt-3 text-white/80 leading-relaxed" data-i18n="about.routine.body">Training four times per week on fixed days. Life happens, but the routine stays — it’s adjusted, not abandoned.</p>
+                        </div>
+                        <div class="border-t border-white/10 pt-6">
+                            <h3 class="text-lg font-semibold" data-i18n="about.reliability.title">Reliability</h3>
+                            <p class="mt-3 text-white/80 leading-relaxed" data-i18n="about.reliability.body">Personal standards that I hold myself to. I don’t break my own commitments and I own my results.</p>
+                        </div>
+                    </div>
+                    <p class="mt-8 text-white/90 font-semibold" data-i18n="about.conclusion1">The formula is simple: put in the work and be patient.</p>
+                    <p class="mt-3 text-white/90" data-i18n="about.conclusion2">Next, I’ll help you reach your goals with a system that works.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <section id="program" class="relative z-10 bg-neutral-900">
+        <div class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-stretch">
+            <div class="order-2 md:order-1 flex flex-col">
+                <h2 class="text-3xl md:text-4xl font-bold" data-i18n="program.title">The Program</h2>
+                <div class="mt-8 grid sm:grid-cols-2 gap-6">
+                    <div class="bg-neutral-800/60 border border-white/10 rounded-2xl p-6 shadow-lg">
+                        <h3 class="text-lg font-semibold" data-i18n="program.forYou.title">This is for you if you:</h3>
+                        <ul class="mt-4 space-y-3 text-white/90">
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-green-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="program.forYou.1">Want to get stronger</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-green-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="program.forYou.2">Want to build more muscle</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-green-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="program.forYou.3">Want to look forward to training</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-green-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="program.forYou.4">Want more confidence</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-green-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="program.forYou.5">Are ready to do the work required for real results</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-green-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="program.forYou.6">Want to learn efficient, proper lifting technique</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-green-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="program.forYou.7">Want more daily energy</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-neutral-800/60 border border-white/10 rounded-2xl p-6 shadow-lg">
+                        <h3 class="text-lg font-semibold" data-i18n="program.notForYou.title">This is not for you if you:</h3>
+                        <ul class="mt-4 space-y-3 text-white/80">
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-red-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="program.notForYou.1">Can’t follow a plan or instructions</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-red-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="program.notForYou.2">Only want random workouts</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-red-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="program.notForYou.3">Prefer shortcuts instead of consistency</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-red-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="program.notForYou.4">Don’t want change</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-red-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="program.notForYou.5">Prefer the couch over progress</span></li>
+                            <li class="flex items-start gap-3"><svg class="w-5 h-5 shrink-0 text-red-400 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="program.notForYou.6">Are fine curling in the corner without results</span></li>
+                        </ul>
+                    </div>
+                    </div>
+                <p class="mt-8 text-white font-semibold" data-i18n="program.closing">This is for those who want to become the strongest version of themselves.</p>
+                <div class="mt-6">
+                    <a href="#contact" class="inline-flex items-center gap-3 bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-300 transition-colors" data-i18n="program.cta">Contact me</a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 relative rounded-2xl overflow-hidden min-h-[60vh] md:min-h-[80vh] shadow-2xl">
+                <img src="about3.png" alt="Program highlight" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-l from-neutral-900/20 to-neutral-900/60"></div>
+                </div>
+            </div>
+        </section>
+    <section id="faq" class="relative z-10 bg-neutral-950">
+        <div class="max-w-4xl mx-auto px-6 py-24">
+            <h2 class="text-3xl md:text-4xl font-bold" data-i18n="faq.title">FAQ</h2>
+            <p class="mt-2 text-white/60" data-i18n="faq.subtitle">Common questions about the program and coaching.</p>
+
+            <div class="mt-10 space-y-4">
+                <details class="faq-item group bg-neutral-900/60 border border-white/10 rounded-xl p-5 transition-colors">
+                    <summary class="flex items-center justify-between cursor-pointer select-none">
+                        <span class="text-lg font-semibold" data-i18n="faq.q1">How does the program work?</span>
+                        <svg class="faq-icon w-5 h-5 text-white/70 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <div class="mt-3 text-white/80 leading-relaxed" data-i18n="faq.a1">
+                        You get a clear training plan that adapts to your progress. I check in, answer questions, and adjust so you keep moving forward.
+                    </div>
+                </details>
+
+                <details class="faq-item group bg-neutral-900/60 border border-white/10 rounded-xl p-5">
+                    <summary class="flex items-center justify-between cursor-pointer select-none">
+                        <span class="text-lg font-semibold" data-i18n="faq.q2">Who is this for?</span>
+                        <svg class="faq-icon w-5 h-5 text-white/70 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <div class="mt-3 text-white/80 leading-relaxed" data-i18n="faq.a2">
+                        Anyone who wants to get stronger, add muscle, and work consistently towards clear goals. Beginners and advanced lifters both get a tailored plan.
+                    </div>
+                </details>
+
+                <details class="faq-item group bg-neutral-900/60 border border-white/10 rounded-xl p-5">
+                    <summary class="flex items-center justify-between cursor-pointer select-none">
+                        <span class="text-lg font-semibold" data-i18n="faq.q3">What equipment do I need?</span>
+                        <svg class="faq-icon w-5 h-5 text-white/70 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <div class="mt-3 text-white/80 leading-relaxed" data-i18n="faq.a3">
+                        Basic gym equipment is enough (bench, barbell, plates, rack). If you have other gear, we’ll adapt the plan to your setup.
+                    </div>
+                </details>
+
+                <details class="faq-item group bg-neutral-900/60 border border-white/10 rounded-xl p-5">
+                    <summary class="flex items-center justify-between cursor-pointer select-none">
+                        <span class="text-lg font-semibold" data-i18n="faq.q4">How often will I train?</span>
+                        <svg class="faq-icon w-5 h-5 text-white/70 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <div class="mt-3 text-white/80 leading-relaxed" data-i18n="faq.a4">
+                        Typically 3–5 times per week depending on your experience, goals, and lifestyle. We’ll find a sustainable routine you can stick to.
+                    </div>
+                </details>
+
+                <details class="faq-item group bg-neutral-900/60 border border-white/10 rounded-xl p-5">
+                    <summary class="flex items-center justify-between cursor-pointer select-none">
+                        <span class="text-lg font-semibold" data-i18n="faq.q5">How do I contact you?</span>
+                        <svg class="faq-icon w-5 h-5 text-white/70 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </summary>
+                    <div class="mt-3 text-white/80 leading-relaxed" data-i18n="faq.a5">
+                        Send me a DM on Instagram — fastest way to get started. You’ll find the button in the “Get in touch” section below.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section id="career" class="relative z-10 bg-neutral-950">
+        <div class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-10 items-stretch">
+            <!-- Image side -->
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl min-h-[50vh]">
+                <img src="career.png" alt="Competition platform" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/60 to-transparent"></div>
+            </div>
+
+            <!-- Content side -->
+            <div class="bg-neutral-900/60 border border-white/10 rounded-2xl p-8 flex flex-col">
+                <h2 class="text-3xl md:text-4xl font-bold">Tómas Darri Þorsteinsson</h2>
+                <div class="mt-2 h-1 w-16 bg-yellow-400"></div>
+                <p class="mt-6 text-white/80" data-i18n="career.blurb1">Powerlifter and strength coach. Ranked No. 1 all-time in Iceland. Eleven overall powerlifting titles and multiple national records.</p>
+
+                <ul class="mt-6 space-y-3 text-white/90">
+                    <li class="flex items-start gap-3"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-yellow-400"></span><span data-i18n="career.li1">Powerlifter and strength coach</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-yellow-400"></span><span data-i18n="career.li2">Ranked No.1 all time in Iceland</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-yellow-400"></span><span data-i18n="career.li3">11 overall powerlifting titles and many records</span></li>
+                </ul>
+
+                <p class="mt-6 text-white/80" data-i18n="career.blurb2">I work with athletes and dedicated lifters who want to build real strength, move well, and compete with confidence. Programming focuses on long-term progress, technical quality, and consistency.</p>
+
+                <div class="mt-8 grid sm:grid-cols-3 gap-4">
+                    <div class="rounded-xl bg-neutral-800/60 border border-white/10 p-4 text-center">
+                        <div class="text-3xl font-bold" data-i18n="career.stat1.value">11</div>
+                        <div class="text-white/60 text-sm mt-1" data-i18n="career.stat1.label">Overall Titles</div>
+                    </div>
+                    <div class="rounded-xl bg-neutral-800/60 border border-white/10 p-4 text-center">
+                        <div class="text-3xl font-bold" data-i18n="career.stat2.value">#1</div>
+                        <div class="text-white/60 text-sm mt-1" data-i18n="career.stat2.label">All-Time Iceland</div>
+                    </div>
+                    <div class="rounded-xl bg-neutral-800/60 border border-white/10 p-4 text-center">
+                        <div class="text-3xl font-bold" data-i18n="career.stat3.value">PR</div>
+                        <div class="text-white/60 text-sm mt-1" data-i18n="career.stat3.label">Multiple Records</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <section id="contact" class="relative z-10 bg-neutral-900">
+        <div class="max-w-3xl mx-auto px-6 py-16 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold" data-i18n="contact.title">Get in touch with me!</h2>
+            <p class="mt-3 text-white/80" data-i18n="contact.subtitle">No forms or fuss. If this resonates, send me a message on Instagram and we’ll talk next steps.</p>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex items-center gap-3 bg-white text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-400 transition-colors">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zM17.75 6a1.25 1.25 0 1 1-1.25 1.25A1.25 1.25 0 0 1 17.75 6z"/></svg>
+                <span data-i18n="contact.cta">DM me on Instagram</span>
+            </a>
+            </div>
+        </section>
+
+    <!-- Mobile full-screen menu -->
+    <div id="mobileMenu" class="fixed inset-0 z-50 hidden bg-black/95 p-8">
+        <div class="flex justify-end">
+            <button id="closeMenu" aria-label="Close menu" class="w-10 h-10 rounded border border-white/70 flex items-center justify-center">✕</button>
+                                </div>
+        <div class="mt-12 space-y-6 text-2xl font-semibold">
+            <a href="#about" class="block">ABOUT ME</a>
+            <a href="#program" class="block">THE PROGRAM</a>
+            <a href="#faq" class="block">FAQ</a>
+            <a href="#career" class="block">CAREER</a>
+            <a href="#contact" class="block">GET IN TOUCH WITH ME!</a>
+                        </div>
+                    </div>
+
+    <script>
+        const i18n = {
+            en: {
+                'nav.about': 'About Me',
+                'nav.program': 'The Program',
+                'nav.faq': 'FAQ',
+                'nav.career': 'Career',
+                'nav.contact': 'Get in touch',
+                'hero.tag': 'Strongman',
+                'hero.title': 'Tómas Darri Þorsteinsson',
+                'about.title': 'About Me',
+                'about.intro': 'How did I get to where I am today? From sitting at home to becoming Iceland’s top powerlifter — and what you can do to maximize your own progress.',
+                'about.agi.title': 'Discipline',
+                'about.agi.body': 'Self-control and sticking to the plan. Some days energy is low; you show up anyway and do the work. Those sessions often turn out best.',
+                'about.patience.title': 'Patience',
+                'about.patience.body': 'Clear short- and long-term goals, executed consistently. Progress is built day by day by completing the right work.',
+                'about.routine.title': 'Routine',
+                'about.routine.body': 'Training four times per week on fixed days. Life happens, but the routine stays — it’s adjusted, not abandoned.',
+                'about.reliability.title': 'Reliability',
+                'about.reliability.body': 'Personal standards that I hold myself to. I don’t break my own commitments and I own my results.',
+                'about.conclusion1': 'The formula is simple: put in the work and be patient.',
+                'about.conclusion2': 'Next, I’ll help you reach your goals with a system that works.',
+                'program.title': 'The Program',
+                'program.closing': 'This is for those who want to become the strongest version of themselves.',
+                'program.cta': 'Contact me',
+                'program.forYou.title': 'This is for you if you:',
+                'program.forYou.1': 'Want to get stronger',
+                'program.forYou.2': 'Want to build more muscle',
+                'program.forYou.3': 'Want to look forward to training',
+                'program.forYou.4': 'Want more confidence',
+                'program.forYou.5': 'Are ready to do the work required for real results',
+                'program.forYou.6': 'Want to learn efficient, proper lifting technique',
+                'program.forYou.7': 'Want more daily energy',
+                'program.notForYou.title': 'This is not for you if you:',
+                'program.notForYou.1': 'Can’t follow a plan or instructions',
+                'program.notForYou.2': 'Only want random workouts',
+                'program.notForYou.3': 'Prefer shortcuts instead of consistency',
+                'program.notForYou.4': 'Don’t want change',
+                'program.notForYou.5': 'Prefer the couch over progress',
+                'program.notForYou.6': 'Are fine curling in the corner without results',
+                'faq.title': 'FAQ',
+                'faq.subtitle': 'Common questions about the program and coaching.',
+                'faq.q1': 'How does the program work?',
+                'faq.a1': 'You get a clear training plan that adapts to your progress. I check in, answer questions, and adjust so you keep moving forward.',
+                'faq.q2': 'Who is this for?',
+                'faq.a2': 'Anyone who wants to get stronger, add muscle, and work consistently towards clear goals. Beginners and advanced lifters both get a tailored plan.',
+                'faq.q3': 'What equipment do I need?',
+                'faq.a3': 'Basic gym equipment is enough (bench, barbell, plates, rack). If you have other gear, we’ll adapt the plan to your setup.',
+                'faq.q4': 'How often will I train?',
+                'faq.a4': 'Typically 3–5 times per week depending on your experience, goals, and lifestyle. We’ll find a sustainable routine you can stick to.',
+                'faq.q5': 'How do I contact you?',
+                'faq.a5': 'Send me a DM on Instagram — fastest way to get started. You’ll find the button in the “Get in touch” section below.',
+                'contact.title': 'Get in touch with me!',
+                'contact.subtitle': 'No forms or fuss. If this resonates, send me a message on Instagram and we’ll talk next steps.',
+                'contact.cta': 'DM me on Instagram',
+                'career.blurb1': 'Powerlifter and strength coach. Ranked No. 1 all-time in Iceland. Eleven overall powerlifting titles and multiple national records.',
+                'career.li1': 'Powerlifter and strength coach',
+                'career.li2': 'Ranked No.1 all time in Iceland',
+                'career.li3': '11 overall powerlifting titles and many records',
+                'career.blurb2': 'I work with athletes and dedicated lifters who want to build real strength, move well, and compete with confidence. Programming focuses on long-term progress, technical quality, and consistency.',
+                'career.stat1.value': '11',
+                'career.stat1.label': 'Overall Titles',
+                'career.stat2.value': '#1',
+                'career.stat2.label': 'All-Time Iceland',
+                'career.stat3.value': 'PR',
+                'career.stat3.label': 'Multiple Records'
+            },
+            is: {
+                'nav.about': 'Um mig',
+                'nav.program': 'Prógrammið',
+                'nav.faq': 'Algengar spurningar',
+                'nav.career': 'Ferill',
+                'nav.contact': 'Hafðu samband',
+                'hero.tag': 'Kraftlyftingar',
+                'hero.title': 'Tómas Darri Þorsteinsson',
+                'about.title': 'Um mig',
+                'about.intro': 'Hvernig komst ég á þann stað sem ég er í dag? Frá sófanum yfir í efsta sæti í kraftlyftingum — og hvað getur þú gert til að hámarka þinn árangur.',
+                'about.agi.title': 'Agi',
+                'about.agi.body': 'Sjálfstjórn og að fylgja áætlun. Sumir dagar eru erfiðari; þá mætir maður samt og klárar verkið. Þær æfingar verða oft bestu æfingarnar.',
+                'about.patience.title': 'Þolinmæði',
+                'about.patience.body': 'Skýr skammtíma- og langtímamarkmið framkvæmd af stöðugleika. Árangur byggist upp dag frá degi.',
+                'about.routine.title': 'Rútína',
+                'about.routine.body': 'Æfi fjórum sinnum í viku á föstum dögum. Lífið gerist, en rútínan heldur — hún aðlagast, fellur ekki niður.',
+                'about.reliability.title': 'Áreiðanleiki',
+                'about.reliability.body': 'Persónuleg viðmið sem ég stend við. Ég svík ekki eigin loforð og ber ábyrgð á niðurstöðum.',
+                'about.conclusion1': 'Formúlan er einföld: vinna stöðugt og sýna þolinmæði.',
+                'about.conclusion2': 'Næst hjálpa ég þér að ná markmiðum með kerfi sem virkar.',
+                'program.title': 'Prógrammið',
+                'program.closing': 'Fyrir þá sem vilja verða sterkasta útgáfan af sjálfum sér.',
+                'program.cta': 'Hafðu samband',
+                'program.forYou.title': 'Þetta er fyrir þig ef þú:',
+                'program.forYou.1': 'Vilt verða sterkari',
+                'program.forYou.2': 'Vilt bæta á þig meiri vöðvamassa',
+                'program.forYou.3': 'Vilt hlakka til að mæta á æfingar',
+                'program.forYou.4': 'Vilt aukið sjálfstraust',
+                'program.forYou.5': 'Ert tilbúinn að leggja inn vinnu sem þarf til að ná alvöru árangri',
+                'program.forYou.6': 'Vilt læra rétta og skilvirka lyftitækni',
+                'program.forYou.7': 'Vilt verða orkumeiri í daglegu lífi',
+                'program.notForYou.title': 'Þetta er alls ekki fyrir þig ef þú:',
+                'program.notForYou.1': 'Getur ekki fylgja plani eða fyrirmælum',
+                'program.notForYou.2': 'Vilt bara tilviljanakenndar æfingar',
+                'program.notForYou.3': 'Vilt frekar flýtileiðir en stöðugleika',
+                'program.notForYou.4': 'Vilt ekki breytingu',
+                'program.notForYou.5': 'Kýs frekar sófann en framfarir',
+                'program.notForYou.6': 'Er í lagi með að krulla í horni án árangurs',
+                'faq.title': 'Algengar spurningar',
+                'faq.subtitle': 'Algengar spurningar um prógrammið og samstarfið.',
+                'faq.q1': 'Hvernig virkar prógrammið?',
+                'faq.a1': 'Þú færð skýra æfingaáætlun sem aðlagast framvindu. Ég fylgi eftir, svara spurningum og stilli áætlunina svo þú haldir áfram.',
+                'faq.q2': 'Hverjum hentar þetta?',
+                'faq.a2': 'Fyrir alla sem vilja verða sterkari, bæta vöðva og vinna markvisst að skýrum markmiðum. Byrjendur og lengra komnir fá sérsniðið plan.',
+                'faq.q3': 'Hvað með búnað og aðstöðu?',
+                'faq.a3': 'Grunnbúnaður í stöð (bekkur, stöng, lóð, rekk) er nóg. Við aðlögum síðan að þinni aðstöðu.',
+                'faq.q4': 'Hversu oft eru æfingar?',
+                'faq.a4': 'Yfirleitt 3–5x í viku eftir reynslu, markmiðum og lífsstíl. Við finnum sjálfbæra rútínu.',
+                'faq.q5': 'Hvernig hef ég samband?',
+                'faq.a5': 'Sendu mér DM á Instagram. Hnappurinn er í „Hafðu samband“ neðar á síðunni.',
+                'contact.title': 'Hafðu samband',
+                'contact.subtitle': 'Engin form eða vesen. Ef þetta talar til þín – sendu mér skilaboð á Instagram og við ræðum næstu skref.',
+                'contact.cta': 'Senda skilaboð á Instagram',
+                'career.blurb1': 'Kraftlyftingamaður og styrktarþjálfari. Í efsta sæti allra tíma á Íslandi. Ellefu heildartitlar og fjölmörg Íslandsmet.',
+                'career.li1': 'Kraftlyftingamaður og styrktarþjálfari',
+                'career.li2': 'Í efsta sæti allra tíma á Íslandi',
+                'career.li3': '11 heildartitlar í kraftlyftingum og mörg met',
+                'career.blurb2': 'Ég vinn með íþróttafólki og metnaðarfullum lyfturum sem vilja byggja raunverulegan styrk, hreyfa sig vel og keppa af öryggi. Áhersla á langtímaframfarir, góða tækni og stöðugleika.',
+                'career.stat1.value': '11',
+                'career.stat1.label': 'Heildartitlar',
+                'career.stat2.value': '#1',
+                'career.stat2.label': 'Allra tíma á Íslandi',
+                'career.stat3.value': 'Met',
+                'career.stat3.label': 'Fjölmörg met'
+            }
+        };
+        let currentLang = 'en';
+        function applyI18n(lang){
+            document.querySelectorAll('[data-i18n]').forEach(node => {
+                const key = node.getAttribute('data-i18n');
+                const text = i18n[lang][key];
+                if (text) node.textContent = text;
+            });
+            const label = document.getElementById('lang-label');
+            if (label) label.textContent = lang === 'en' ? 'EN' : 'IS';
+        }
+        document.getElementById('lang').addEventListener('click', () => {
+            currentLang = currentLang === 'en' ? 'is' : 'en';
+            applyI18n(currentLang);
+        });
+        document.addEventListener('DOMContentLoaded', () => applyI18n(currentLang));
+    </script>
+    <script>
+        // Rotate FAQ icon on open/close
+        document.querySelectorAll('#faq details').forEach((el) => {
+            el.addEventListener('toggle', () => {
+                const icon = el.querySelector('.faq-icon');
+                if (icon) {
+                    icon.style.transform = el.open ? 'rotate(45deg)' : 'rotate(0deg)';
+                }
+            });
+        });
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMenu = document.getElementById('closeMenu');
+
+        function openMenu() {
+            mobileMenu.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+        function hideMenu() {
+            mobileMenu.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+        menuBtn.addEventListener('click', openMenu);
+        closeMenu.addEventListener('click', hideMenu);
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) hideMenu();
+        });
+        mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', hideMenu));
+    </script>
+</body>
+</html>
+
